@@ -1,0 +1,33 @@
+# Ignore Python virtual environments
+venv/
+donut_env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore dataset files except zip
+Data/donut_data/*
+!Data/donut_data/*.zip
+
+# Ignore model outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Ignore large model directories
+./donut-math/
+./donut-math-model/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
